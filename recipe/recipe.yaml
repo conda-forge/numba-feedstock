@@ -28,6 +28,7 @@ source:
         - patches/disable-jump-tables-on-riscv64.patch
         - patches/riscv64-baseline-target-features.patch
         - patches/fix-cmath-nan-sign-on-riscv64.patch
+        - patches/skip-test_chrome_trace-on-riscv64.patch
 
 build:
   number: ${{ build_number }}
